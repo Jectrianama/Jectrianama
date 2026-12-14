@@ -40,6 +40,7 @@ Agricultural management and crop optimization require the analysis of complex da
   - Introduced Local Biplot, a method combining **UMAP** with affine transformations and SVD decomposition to codify non-stationary data patterns.
   - Applied the method to remote sensing data for precision agriculture, improving feature relevance and prediction accuracy.
   - Enhanced interpretability and clustering performance for both synthetic and real-world datasets.
+  - Developed [**VICTool**](https://github.com/Jectrianama/VicTool_1.0), an open-source desktop application to batch-compute vegetation indices (NDVI, NDRE, SAVI, GA, EXG…) from multispectral and RGB drone imagery and extract per-plot statistics.
 
 <!--[Explore the repository](#) | [Read the paper](#)-->
 
@@ -75,6 +76,14 @@ Agricultural management and crop optimization require the analysis of complex da
         <a href="https://github.com/UN-GCPDS/python-gcpds.localbiplot"> 
           <img src="https://github.com/UN-GCPDS/python-gcpds.localbiplot/blob/main/docs/source/notebooks/_images/localbip_logo.png" alt="LocalBiplot" width="200"/>
           <br><strong>UMAP-Based Local Biplot</strong>
+        </a>
+      </div>
+    </td>
+   <td>
+      <div style="margin: 10px; padding: 10px; text-align: center; width: 200px;">
+        <a href="https://github.com/Jectrianama/VicTool_1.0">
+          <img src="https://raw.githubusercontent.com/Jectrianama/VicTool_1.0/main/packaging/victool_icon.png" alt="VICTool" width="200"/>
+          <br><strong>VICTool: Vegetation Index Calculation Tool</strong>
         </a>
       </div>
     </td>
