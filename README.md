@@ -82,7 +82,7 @@ Agricultural management and crop optimization require the analysis of complex da
    <td>
       <div style="margin: 10px; padding: 10px; text-align: center; width: 200px;">
         <a href="https://github.com/Jectrianama/VicTool_1.0">
-          <img src="https://raw.githubusercontent.com/Jectrianama/VicTool_1.0/main/packaging/victool_icon.png" alt="VICTool" width="200"/>
+          <img src="https://raw.githubusercontent.com/Jectrianama/VicTool_1.0/main/packaging/victool_icon.png" alt="VICTool" width="180"/>
           <br><strong>VICTool 1.0</strong>
         </a>
       </div>
