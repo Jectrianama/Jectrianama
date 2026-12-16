@@ -71,7 +71,7 @@ Agricultural management and crop optimization require the analysis of complex da
 ## Projects
 <table align="center">
  <tr>
-   <td>
+   <td align="center">
       <div style="margin: 10px; padding: 10px; text-align: center; width: 200px;">
         <a href="https://github.com/UN-GCPDS/python-gcpds.localbiplot"> 
           <img src="https://github.com/UN-GCPDS/python-gcpds.localbiplot/blob/main/docs/source/notebooks/_images/localbip_logo.png" alt="LocalBiplot" width="200"/>
